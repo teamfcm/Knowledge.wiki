@@ -37,31 +37,31 @@
 ## Rvalue References, Move Semantics, and Perfect Forwarding
 
 + Item23 : Understand std::move and std::forward 
-+ Item24 : 
-+ Item25 : 
-+ Item26 : 
-+ Item27 : 
-+ Item28 : 
-+ Item29 : 
-+ Item30 : 
++ Item24 : Distinguish universal references from rvalue references
++ Item25 : Use std::move on rvalue references, std::forward on universal references
++ Item26 : Avoid overloading on universal references
++ Item27 : Familiarize yourself with alternatives to overloading on universal references
++ Item28 : Understand reference collapsing
++ Item29 : Assume that move operations are not present, not cheap and not used
++ Item30 : Familiarize yourself with perfect forwarding failure cases
 
 ## Lambda expressions
 
-+ Item31 : 
-+ Item32 : 
-+ Item33 : 
-+ Item34 : 
++ Item31 : Avoid default capture modes
++ Item32 : Use init capture to move objects into closures
++ Item33 : Use decltype on auto&& parameters to std::forward them
++ Item34 : Prefer lambdas to std::bind
 
 ## The Concurrency API
 
-+ Item35 : 
-+ Item36 : 
-+ Item37 : 
-+ Item38 : 
-+ Item39 : 
-+ Item40 : 
++ Item35 : Prefer task-based programming to thread-based
++ Item36 : Specify std::launch::async if asynchronicity is essential
++ Item37 : Make std::threads unjoinabled on all paths
++ Item38 : Be aware of varying thread handle destructor behavior
++ Item39 : Consider void futures for one-shot event communication
++ Item40 : Use std::atomic for concurrency volatile for special memory
 
 ## Tweaks 
 
-+ Item41 : 
-+ Item42 : 
++ Item41 : Consider pass by value for copyable parameters that are cheap to move and always copied
++ Item42 : Consider emplacement instead of insertion
