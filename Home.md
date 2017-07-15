@@ -4,7 +4,7 @@ This project is a collaboration between the three of us. We collect knowledge an
 
 Here's the list of Ressources we worked on:
 https://github.com/teamfcm/Knowledge/wiki/%5BEffective-Cpp%5D-Index
-+ [Effective C++](/teamfcm/wiki/[Effective-Cpp]-Index) (Scott Meyers)
++ [Effective C++]([Effective-Cpp]-Index) (Scott Meyers)
 + [More Effective C++](/) (Scott Meyers)
 + [Effective Modern C++](/) (Scott Meyers)
 + Code Complete (Steve McConnell)
