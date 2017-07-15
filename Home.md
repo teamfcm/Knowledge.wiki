@@ -3,7 +3,8 @@
 This project is a collaboration between the three of us. We collect knowledge and make a summary here on this wiki.
 
 Here's the list of Ressources we worked on:
-+ [Effective C++](/) (Scott Meyers)
+https://github.com/teamfcm/Knowledge/wiki/%5BEffective-Cpp%5D-Index
++ [Effective C++](/[Effective-Cpp]-Index) (Scott Meyers)
 + [More Effective C++](/) (Scott Meyers)
 + [Effective Modern C++](/) (Scott Meyers)
 + Code Complete (Steve McConnell)
