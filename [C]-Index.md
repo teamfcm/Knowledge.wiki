@@ -10,6 +10,8 @@ C is a **general-purpose**, **imperative** computer programming language, suppor
 
 Here is a list of keywords we believe are important to know. Come back often, the list expands with time !
 
-| Label  | Definition  | Quick Example  |
-|---|---|---|
-| Binary  | Binary means 0 or 1. Duh.  | ```c 01011101 // => 8 bits form 1 byte``` |
+### Binary
+
+```
+01011011 // 8 bits form 1 byte
+```
