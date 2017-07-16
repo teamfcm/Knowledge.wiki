@@ -13,5 +13,5 @@ Here is a list of keywords we believe are important to know. Come back often, th
 ### Binary
 
 ```
-01011011 // 8 bits form 1 byte
+01011011 // 8 bits form 1 byte !
 ```
