@@ -12,15 +12,4 @@ Here is a list of keywords we believe are important to know. Come back often, th
 
 | Label  | Definition  | Quick Example  |
 |---|---|---|
-| Binary  | Binary means 0 or 1. Duh.  |
-```c
-int main(void)
-{
-	int i = 0;
-	while (i < 100)
-	{
-		i++;
-	}
-	return i;	
-}
-```  |
+| Binary  | Binary means 0 or 1. Duh.  | ```c 01011101 // => 8 bits form 1 byte``` |
