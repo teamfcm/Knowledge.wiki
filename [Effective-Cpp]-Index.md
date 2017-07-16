@@ -2,6 +2,8 @@
 
 ## Summary
 
+Effective C++ lays the foundation of the knowledge you need to start improving you C++ programming skills. Make sure you are on point with this knowledge. 
+
 ### Chapter 1 : Accustoming Yourself to C++ 
 
 + Item1 : View C++ as a collection of languages
